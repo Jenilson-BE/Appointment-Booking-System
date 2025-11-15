@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Sriracha&display=swap');
+
+@import "tailwindcss";
+
+*{
+    font-family : outfit;
+}
+
+.active hr {
+    @apply block
+}
+
+.bg-primary{
+    @apply bg-blue-400
+}
+
+::-webkit-scrollbar{
+    @apply hidden
+}
+
+/* .grid-auto{
+    @apply 
+} */
+
+@media (max-width:740px){
+    .active p{
+        @apply text-white bg-blue-400
+    }
+}
